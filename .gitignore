@@ -1,0 +1,18 @@
+node_modules/
+coverage/
+build/
+# Lokale Daten der App, wenn DATA_DIR fehlt (src/db.js), samt app.db-wal und app.db-shm
+data/
+.env
+.env.*
+.DS_Store
+
+# Schlüssel, Datenbanken und Secret-Ordner nie committen (auch in Apps, die aus diesem Golden Master entstehen).
+# secrets/ in jeder Tiefe; Ausnahme: .agents/skills/secrets/ ist ein Skill und bleibt erfasst.
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+secrets/
+!.agents/skills/secrets/
